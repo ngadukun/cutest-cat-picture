@@ -188,9 +188,9 @@ def draw(cv):
 
     # ---- Kitten body, tucked under the blanket ----
     # Tail curling out on the left.
-    cv.arc(235, 640, 95, math.radians(200), math.radians(340), 34, GINGER)
-    cv.arc(235, 640, 95, math.radians(200), math.radians(340), 20, GINGER_LIGHT)
-    cv.disc(330, 585, 26, GINGER_LIGHT)
+    cv.arc(235, 640, 95, math.radians(200), math.radians(340), 46, GINGER)
+    cv.arc(235, 640, 95, math.radians(200), math.radians(340), 28, GINGER_LIGHT)
+    cv.disc(330, 585, 32, GINGER_LIGHT)
     cv.disc(330, 585, 26, GINGER, 0.25)
 
     # Body blob.
