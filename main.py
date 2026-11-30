@@ -313,7 +313,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     cv = Canvas(W, H)
     draw(cv)
-    path = os.path.join(out_dir, "cat.png")
+    path = os.path.join(out_dir, "entry.png")
     with open(path, "wb") as f:
         f.write(png_bytes(cv))
     print("wrote", path, cv.w, "x", cv.h)

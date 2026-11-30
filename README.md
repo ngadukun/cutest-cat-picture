@@ -12,7 +12,7 @@ A ginger kitten with big green eyes peeks out of a soft blue blanket, paws resti
 python3 main.py
 ```
 
-The program writes a single image, `cat.png`, to the directory in `MAKEFUN_OUTPUT_DIR` (or next to `main.py` when that variable is unset).
+The program writes a single image, `entry.png`, to the directory in `MAKEFUN_OUTPUT_DIR` (or next to `main.py` when that variable is unset).
 
 ---
 
